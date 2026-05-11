@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+
+App.config.local
+**/App.config.local
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+*.log
+Logs/
